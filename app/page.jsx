@@ -138,15 +138,15 @@ function Projects() {
             <article key={p.slug} className="flex flex-col overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-black/5">
               <div className="relative aspect-[16/9]">
                 <Image src={`/projects/${p.slug}.png`} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
-                {p.status && (
-                  <span className="absolute right-3 bottom-3 rounded-full bg-ink/80 px-3 py-1 text-xs font-semibold text-accent backdrop-blur">
-                    {p.status}
-                  </span>
-                )}
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="display text-3xl">{p.title}</h3>
-                <p className="mt-2 font-semibold text-amber-700">{p.result}</p>
+                <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-semibold text-amber-700">
+                  {p.result}
+                  {p.status && (
+                    <span className="rounded-full bg-ink px-2.5 py-0.5 text-xs text-accent">{p.status}</span>
+                  )}
+                </p>
                 <p className="mt-3 flex-1 leading-relaxed text-paper-muted">{p.body}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {p.tags.map((t) => (
