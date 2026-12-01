@@ -1,8 +1,8 @@
-# React + Vite
+# mikethemerchant.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mike Bender's site: manufacturing systems architecture, from the plant floor to the top floor.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Stack:** Next.js (App Router) + Tailwind CSS, hosted on Vercel.
+- **Deploy:** push to `master` and it goes live in about 30 seconds. A branch gets a Vercel preview link.
+- **Change the words:** everything the site says is in `lib/content.js`.
+- **Run locally:** `npm install`, then `npm run dev`.
