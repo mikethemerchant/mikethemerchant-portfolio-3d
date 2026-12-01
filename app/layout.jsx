@@ -20,6 +20,7 @@ export const metadata = {
     url: "https://mikethemerchant.com",
     siteName: "MikeTheMerchant",
     type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
 };
 

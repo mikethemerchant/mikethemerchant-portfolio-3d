@@ -135,12 +135,18 @@ function Projects() {
         <SectionHead kicker="Built in the open" title="Projects." dark={false} />
         <div className="grid gap-8 md:grid-cols-2">
           {projects.map((p) => (
-            <article key={p.title} className="flex flex-col overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-black/5">
+            <article key={p.slug} className="flex flex-col overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-black/5">
               <div className="relative aspect-[16/9]">
-                <Image src={p.image} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+                <Image src={`/projects/${p.slug}.png`} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+                {p.status && (
+                  <span className="absolute right-3 bottom-3 rounded-full bg-ink/80 px-3 py-1 text-xs font-semibold text-accent backdrop-blur">
+                    {p.status}
+                  </span>
+                )}
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="display text-3xl">{p.title}</h3>
+                <p className="mt-2 font-semibold text-amber-700">{p.result}</p>
                 <p className="mt-3 flex-1 leading-relaxed text-paper-muted">{p.body}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {p.tags.map((t) => (
@@ -156,7 +162,7 @@ function Projects() {
                     </a>
                   )}
                   <a href={p.repo} target="_blank" rel="noopener noreferrer" className="text-ink underline decoration-accent decoration-2 underline-offset-4">
-                    Read the case study
+                    {p.video ? "Read the case study" : "See the code"}
                   </a>
                 </div>
               </div>

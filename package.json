@@ -2,10 +2,12 @@
   "name": "mikethemerchant-site",
   "private": true,
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "brand": "node brand/render.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "5.0.3",
