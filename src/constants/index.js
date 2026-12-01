@@ -35,6 +35,7 @@ import {
     Python,
     SQL,
     woodgrain,
+    jeldwen,
   } from "../assets";
   
   export const navLinks = [
@@ -49,6 +50,16 @@ import {
     {
       id: "contact",
       title: "Contact",
+    },
+    {
+      id: "linkedin",
+      title: "LinkedIn",
+      url: "https://www.linkedin.com/in/michael-bender-mikethemerchant/",
+    },
+    {
+      id: "youtube",
+      title: "YouTube",
+      url: "https://www.youtube.com/@mikethemerchant",
     },
   ];
   
@@ -104,11 +115,23 @@ import {
       company_name: "Woodgrain",
       icon: woodgrain,
       iconBg: "#e5e7eb", // lighter background for Woodgrain badge
-      date: "April 2024 – Present",
+      date: "January 2025 – Present",
       points: [
         "Led the technical integration and onboarding of an acquired company, overseeing all aspects from network hardware and Azure cloud migration to end-user computer reimaging, ensuring zero business disruption.",
         "Championed the data modernization and application readiness effort, including database migration, legacy app updates, and comprehensive UAT, while onboarding new support partners for the ERP ecosystem.",
         "Integrated Tricentis Tosca into SAP S4, designing automated test strategies and embedding them within a modern DevOps pipeline to boost quality and accelerate delivery."
+      ],
+    },
+    {
+      title: "Senior System Analyst",
+      company_name: "JELD-WEN (plant acquired by Woodgrain, Jan 2025)",
+      icon: jeldwen,
+      iconBg: "#e5e7eb",
+      date: "May 2024 – January 2025",
+      points: [
+        "Developed a roadmap to replace legacy systems with newer, more efficient technologies, keeping the transition smooth and the infrastructure future-proof.",
+        "Implemented source control in Azure DevOps and carried out server migrations to improve system performance.",
+        "Supported 31 Access databases and 21 SQL Server databases across multiple locations, keeping data intact and available."
       ],
     },
     {

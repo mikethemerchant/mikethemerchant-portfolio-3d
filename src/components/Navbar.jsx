@@ -40,7 +40,12 @@ const Navbar = () => {
               } hover:text-white text-[16px] font-medium cursor-pointer`}
               onClick={() => setActive(link.title)}
             >
-              <a href={`#${link.id}`}>{link.title}</a>
+              <a
+                href={link.url ?? `#${link.id}`}
+                {...(link.url && { target: "_blank", rel: "noopener noreferrer" })}
+              >
+                {link.title}
+              </a>
             </li>
             )) }
         </ul>
@@ -69,7 +74,12 @@ const Navbar = () => {
                     }
                   }
                 >
-                  <a href={`#${link.id}`}>{link.title}</a>
+                  <a
+                href={link.url ?? `#${link.id}`}
+                {...(link.url && { target: "_blank", rel: "noopener noreferrer" })}
+              >
+                {link.title}
+              </a>
                 </li>
                 )) }
             </ul>
