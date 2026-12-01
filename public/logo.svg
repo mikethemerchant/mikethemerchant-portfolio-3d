@@ -1,16 +1,16 @@
 <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="purpleGrad" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#9333ea; stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#581c87; stop-opacity:1" />
+    <linearGradient id="accentGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf47; stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706; stop-opacity:1" />
     </linearGradient>
   </defs>
 
-  <circle cx="50" cy="50" r="45" fill="none" stroke="url(#purpleGrad)" stroke-width="4" />
+  <circle cx="50" cy="50" r="45" fill="none" stroke="url(#accentGrad)" stroke-width="4" />
 
   <path d="M30 70 V35 Q30 30 35 30 H37 Q42 30 45 35 L50 45 L55 35 Q58 30 63 30 H65 Q70 30 70 35 V70" 
         fill="none" 
-        stroke="url(#purpleGrad)" 
+        stroke="url(#accentGrad)" 
         stroke-width="8" 
         stroke-linecap="round" 
         stroke-linejoin="round" />
