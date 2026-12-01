@@ -7,10 +7,6 @@ import { EarthCanvas } from './canvas';
 import { SectionWrapper } from '../hoc';
 import { slideIn } from '../utils/motion';
 
-// template_evt2k0t
-// service_a97ptjg
-// NzJx05jAh7tXtl1Qi
-
 const Contact = () => {
   const formRef = useRef();
   const [form, setForm] = useState({
