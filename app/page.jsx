@@ -1,9 +1,11 @@
 import Image from "next/image";
 import UnsDiagram from "@/components/UnsDiagram";
 import ContactForm from "@/components/ContactForm";
+import ExamplesMenu from "@/components/ExamplesMenu";
 import {
   links,
   nav,
+  examples,
   hero,
   stats,
   capabilities,
@@ -39,6 +41,7 @@ function Nav() {
               {n.label}
             </a>
           ))}
+          <ExamplesMenu items={examples} />
           <a href={links.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-text">
             LinkedIn
           </a>
@@ -48,12 +51,23 @@ function Nav() {
         </nav>
         <details className="relative md:hidden">
           <summary className="cursor-pointer list-none rounded-md border border-line px-3 py-1.5 text-sm">Menu</summary>
-          <div className="absolute right-0 mt-2 flex w-44 flex-col gap-3 rounded-md border border-line bg-panel p-4 text-sm">
+          <div className="absolute right-0 mt-2 flex w-60 flex-col gap-3 rounded-md border border-line bg-panel p-4 text-sm">
             {nav.map((n) => (
               <a key={n.href} href={n.href}>
                 {n.label}
               </a>
             ))}
+            <div className="border-t border-line pt-3">
+              <p className="kicker mb-2 text-[0.7rem]">Examples</p>
+              <div className="flex flex-col gap-2.5">
+                {examples.map((e) => (
+                  <a key={e.href} href={e.href} className="text-text">
+                    {e.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+            <div className="border-t border-line" />
             <a href={links.linkedin} target="_blank" rel="noopener noreferrer">
               LinkedIn
             </a>
