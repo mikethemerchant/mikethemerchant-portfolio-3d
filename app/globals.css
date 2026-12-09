@@ -70,52 +70,62 @@ body {
   }
 }
 
-/* ───────── Flat theme (homepage), after the flat landing-page mockup ───────── */
+/* ───────── Steel theme (homepage), after the monochrome agency mockup ───────── */
 @theme {
-  --color-teal: #145561;
-  --color-teal-deep: #0f4450;
-  --color-mustard: #f6c453;
-  --color-sand: #fbe3a1;
-  --color-coral: #f2603f;
-  --color-aqua: #38e1d8;
-  --color-navy: #0f2a36;
-  --color-cream: #fdf3dc;
-  --color-sky: #a9cbdc;
-  --color-umber: #7a3b12;
+  --color-coal: #0d0f12;
+  --color-char: #16191d;
+  --color-slate: #2b3a47;
+  --color-steelblue: #46627a;
+  --color-fog: #eef0f2;
+  --color-ash: #6b7280;
+  --color-signal: #d0482c;
+  --color-cyan: #19b5c9;
+  --font-head: var(--font-montserrat), var(--font-inter), sans-serif;
 }
 
-.pill {
+.head {
+  font-family: var(--font-head);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.08;
+}
+.eyebrow {
+  font-family: var(--font-head);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.7rem;
+}
+.btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  border-radius: 9999px;
-  font-weight: 700;
-  transition: transform 0.2s, filter 0.2s;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.95rem 1.6rem;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
 }
-.pill:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.05);
-}
+.btn:hover { transform: translateY(-1px); }
+.rule { display: block; height: 2px; width: 3.25rem; background: currentColor; }
 
-.flat-card {
-  border-radius: 1.5rem;
-  transition: transform 0.25s cubic-bezier(.2,.8,.2,1);
-}
-.flat-card:hover {
-  transform: translateY(-4px);
-}
+.mono-img { filter: grayscale(1) contrast(1.05); transition: filter 0.6s; }
+.group:hover .mono-img { filter: grayscale(0) contrast(1); }
 
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
+@keyframes drift {
+  from { transform: scale(1.06); }
+  to { transform: scale(1.12); }
 }
-.float { animation: float 5s ease-in-out infinite; transform-box: fill-box; }
-@keyframes typebar {
-  0%, 100% { transform: scaleX(1); }
-  50% { transform: scaleX(0.7); }
+.drift { animation: drift 24s ease-in-out infinite alternate; transform-origin: 65% 45%; }
+@keyframes riseup {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
 }
-.typebar { animation: typebar 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: left; }
-
+.riseup { animation: riseup 0.9s cubic-bezier(.2,.8,.2,1) both; }
 @media (prefers-reduced-motion: reduce) {
-  .float, .typebar { animation: none; }
+  .drift, .riseup { animation: none; }
 }
