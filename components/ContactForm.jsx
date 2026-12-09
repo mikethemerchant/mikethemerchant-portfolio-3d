@@ -9,7 +9,7 @@ const TEMPLATE_ID = "template_evt2k0t";
 const PUBLIC_KEY = "kbZPPPwVwsHiC-nBM";
 
 const field =
-  "w-full rounded-lg bg-black/50 border border-white/10 px-4 py-3 text-text placeholder:text-muted focus:outline-none focus:border-ember";
+  "w-full rounded-xl bg-white border-2 border-navy/10 px-4 py-3 text-navy placeholder:text-navy/40 focus:outline-none focus:border-aqua";
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -42,15 +42,15 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} className="flex flex-col gap-4">
-      <label className="flex flex-col gap-2 text-sm text-muted">
+      <label className="flex flex-col gap-2 text-sm font-semibold text-navy/70">
         Name
         <input required name="name" value={form.name} onChange={onChange} className={field} placeholder="Your name" />
       </label>
-      <label className="flex flex-col gap-2 text-sm text-muted">
+      <label className="flex flex-col gap-2 text-sm font-semibold text-navy/70">
         Email
         <input required type="email" name="email" value={form.email} onChange={onChange} className={field} placeholder="you@company.com" />
       </label>
-      <label className="flex flex-col gap-2 text-sm text-muted">
+      <label className="flex flex-col gap-2 text-sm font-semibold text-navy/70">
         Message
         <textarea required rows={5} name="message" value={form.message} onChange={onChange} className={field} placeholder="What are you working on?" />
       </label>
@@ -58,11 +58,11 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={status === "sending"}
-          className="btn-ember spaced rounded-full px-7 py-3.5 disabled:opacity-60"
+          className="pill bg-coral px-8 py-3.5 text-cream disabled:opacity-60"
         >
           {status === "sending" ? "Sending…" : "Send"}
         </button>
-        <p role="status" className="text-sm text-muted">
+        <p role="status" className="text-sm font-semibold text-navy/70">
           {status === "sent" && "Thanks. I'll get back to you."}
           {status === "error" && "That didn't go through. Try LinkedIn instead."}
         </p>

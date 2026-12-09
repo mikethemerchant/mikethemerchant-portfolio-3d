@@ -70,130 +70,52 @@ body {
   }
 }
 
-/* ───────── Forge theme (homepage): molten-ember circuitry on black steel ───────── */
+/* ───────── Flat theme (homepage), after the flat landing-page mockup ───────── */
 @theme {
-  --color-ember: #ff6b2c;
-  --color-ember-hot: #ffb057;
-  --color-steel: #07080a;
-  --font-tech: var(--font-chakra), var(--font-barlow), sans-serif;
+  --color-teal: #145561;
+  --color-teal-deep: #0f4450;
+  --color-mustard: #f6c453;
+  --color-sand: #fbe3a1;
+  --color-coral: #f2603f;
+  --color-aqua: #38e1d8;
+  --color-navy: #0f2a36;
+  --color-cream: #fdf3dc;
+  --color-sky: #a9cbdc;
+  --color-umber: #7a3b12;
 }
 
-.forge {
-  background:
-    radial-gradient(60rem 40rem at 70% -10%, rgb(255 107 44 / 0.16), transparent 60%),
-    radial-gradient(40rem 30rem at -10% 40%, rgb(255 107 44 / 0.07), transparent 60%),
-    var(--color-steel);
-}
-
-.tech {
-  font-family: var(--font-tech);
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  line-height: 0.95;
+  transition: transform 0.2s, filter 0.2s;
+}
+.pill:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
 }
 
-.spaced {
-  font-family: var(--font-tech);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.22em;
-  font-size: 0.72rem;
+.flat-card {
+  border-radius: 1.5rem;
+  transition: transform 0.25s cubic-bezier(.2,.8,.2,1);
+}
+.flat-card:hover {
+  transform: translateY(-4px);
 }
 
-.ember-text {
-  background: linear-gradient(100deg, var(--color-ember-hot), var(--color-ember) 55%, #e2401b);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 0 18px rgb(255 107 44 / 0.35));
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
 }
-
-/* The framed "console" panels from the design */
-.console {
-  position: relative;
-  border: 1px solid rgb(255 255 255 / 0.07);
-  border-radius: 1.25rem;
-  background: linear-gradient(180deg, rgb(22 24 29 / 0.92), rgb(13 14 17 / 0.92));
-  box-shadow:
-    0 30px 80px -30px rgb(0 0 0 / 0.9),
-    inset 0 1px 0 rgb(255 255 255 / 0.04);
+.float { animation: float 5s ease-in-out infinite; transform-box: fill-box; }
+@keyframes typebar {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.7); }
 }
-
-.ember-rule {
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--color-ember) 20%, var(--color-ember) 60%, transparent);
-  box-shadow: 0 0 12px rgb(255 107 44 / 0.6);
-}
-
-.dot-grid {
-  background-image: radial-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px);
-  background-size: 22px 22px;
-}
-
-/* Hexagon badges */
-.hex {
-  clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%);
-}
-.hex-badge {
-  transition: transform 0.35s cubic-bezier(.2,.8,.2,1), filter 0.35s;
-  filter: drop-shadow(0 0 14px rgb(255 107 44 / 0.35));
-}
-.group:hover .hex-badge {
-  transform: translateY(-4px) scale(1.06);
-  filter: drop-shadow(0 0 26px rgb(255 107 44 / 0.75));
-}
-
-.ember-card {
-  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
-}
-.ember-card:hover {
-  border-color: rgb(255 107 44 / 0.55);
-  box-shadow: 0 0 0 1px rgb(255 107 44 / 0.25), 0 20px 60px -20px rgb(255 107 44 / 0.35);
-  transform: translateY(-3px);
-}
-
-.btn-ember {
-  background: linear-gradient(180deg, #ff8a3d, var(--color-ember) 60%, #e2501f);
-  color: #120804;
-  box-shadow: 0 0 0 1px rgb(255 160 90 / 0.5) inset, 0 10px 30px -8px rgb(255 107 44 / 0.7);
-  transition: filter 0.2s, box-shadow 0.2s;
-}
-.btn-ember:hover {
-  filter: brightness(1.1);
-  box-shadow: 0 0 0 1px rgb(255 190 120 / 0.7) inset, 0 12px 40px -6px rgb(255 107 44 / 0.9);
-}
-.btn-ghost {
-  border: 1px solid rgb(255 255 255 / 0.14);
-  transition: border-color 0.2s, background 0.2s;
-}
-.btn-ghost:hover {
-  border-color: var(--color-ember);
-  background: rgb(255 107 44 / 0.08);
-}
-
-/* Pulses running along circuit traces */
-@keyframes pulse-run {
-  to { stroke-dashoffset: -260; }
-}
-.trace-pulse {
-  stroke-dasharray: 18 242;
-  animation: pulse-run 2.8s linear infinite;
-}
-@keyframes breathe {
-  0%, 100% { opacity: 0.55; }
-  50% { opacity: 1; }
-}
-.breathe { animation: breathe 3.2s ease-in-out infinite; }
-@keyframes spin-slow { to { transform: rotate(360deg); } }
-.spin-slow { animation: spin-slow 40s linear infinite; transform-origin: center; transform-box: fill-box; }
-
-@keyframes rise {
-  from { opacity: 0; transform: translateY(14px); }
-  to { opacity: 1; transform: none; }
-}
-.rise { animation: rise 0.8s cubic-bezier(.2,.8,.2,1) both; }
+.typebar { animation: typebar 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: left; }
 
 @media (prefers-reduced-motion: reduce) {
-  .trace-pulse, .breathe, .spin-slow, .rise { animation: none; }
+  .float, .typebar { animation: none; }
 }
