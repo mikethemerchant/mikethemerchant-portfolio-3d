@@ -9,7 +9,7 @@ const TEMPLATE_ID = "template_evt2k0t";
 const PUBLIC_KEY = "kbZPPPwVwsHiC-nBM";
 
 const field =
-  "w-full rounded-md bg-ink border border-line px-4 py-3 text-text placeholder:text-muted focus:outline-none focus:border-accent";
+  "w-full rounded-lg bg-black/50 border border-white/10 px-4 py-3 text-text placeholder:text-muted focus:outline-none focus:border-ember";
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -58,7 +58,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={status === "sending"}
-          className="rounded-md bg-accent px-6 py-3 font-semibold text-ink hover:brightness-110 disabled:opacity-60"
+          className="btn-ember spaced rounded-full px-7 py-3.5 disabled:opacity-60"
         >
           {status === "sending" ? "Sending…" : "Send"}
         </button>

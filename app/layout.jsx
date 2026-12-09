@@ -1,10 +1,15 @@
-import { Barlow_Condensed, Inter } from "next/font/google";
+import { Barlow_Condensed, Chakra_Petch, Inter } from "next/font/google";
 import "./globals.css";
 
 const barlow = Barlow_Condensed({
   subsets: ["latin"],
   weight: ["600", "700"],
   variable: "--font-barlow",
+});
+const chakra = Chakra_Petch({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-chakra",
 });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
@@ -26,7 +31,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${barlow.variable} ${inter.variable}`}>
+    <html lang="en" className={`${barlow.variable} ${chakra.variable} ${inter.variable}`}>
       <body>{children}</body>
     </html>
   );
