@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import FlatMonitor from "@/components/FlatMonitor";
 import HexIcon from "@/components/HexIcon";
 import ContactForm from "@/components/ContactForm";
 import ExamplesMenu from "@/components/ExamplesMenu";
@@ -26,16 +25,6 @@ const swatch = [
   { bg: "bg-navy", ink: "text-cream", chip: "bg-mustard text-navy" },
 ];
 
-function Wave({ top, bottom, flip = false }) {
-  return (
-    <div className={`${bottom} -mb-px`} aria-hidden>
-      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className={`block h-14 w-full sm:h-24 ${flip ? "-scale-x-100" : ""}`}>
-        <path d="M0 0h1440v38c-220 70-460 86-720 52S220 40 0 92z" className={top} fill="currentColor" />
-      </svg>
-    </div>
-  );
-}
-
 function SectionHead({ kicker, title, tone = "dark", aside }) {
   const t = tone === "dark" ? "text-navy" : "text-mustard";
   const k = tone === "dark" ? "text-teal" : "text-aqua";
@@ -53,7 +42,7 @@ function SectionHead({ kicker, title, tone = "dark", aside }) {
 
 function Nav() {
   return (
-    <header className="sticky top-0 z-30 bg-teal/95 backdrop-blur">
+    <header className="sticky top-0 z-30 bg-[#07142c]/90 backdrop-blur">
       <div className={`${wrap} flex h-[4.5rem] items-center justify-between`}>
         <a href="#top" className="pill bg-cream px-4 py-2 text-teal shadow-[0_4px_0_#0f4450]">
           <Image src="/logo.svg" alt="" width={22} height={22} />
@@ -106,37 +95,79 @@ function Nav() {
 
 function Hero() {
   return (
-    <section id="top" className="bg-teal">
-      <div className={`${wrap} grid items-center gap-10 pt-12 pb-6 sm:pt-16 lg:grid-cols-[1fr_1.1fr]`}>
-        <div>
+    <section id="top" className="relative overflow-hidden bg-[linear-gradient(100deg,#07142c_0%,#0a2747_38%,#0c6a87_72%,#11a3bc_100%)]">
+      {/* studio light behind the head */}
+      <div className="pointer-events-none absolute top-[-10%] right-[8%] h-[46rem] w-[46rem] rounded-full bg-[radial-gradient(circle,rgb(80_210_235/0.35),transparent_62%)]" />
+      <div className={`${wrap} relative grid min-h-[38rem] items-end lg:min-h-[44rem] lg:grid-cols-[1fr_1.05fr]`}>
+        <div className="relative z-10 self-center pt-14 pb-4 lg:pb-24">
           <p className="text-xs font-bold tracking-[0.25em] text-aqua uppercase">{hero.kicker}</p>
-          <h1 className="display mt-4 text-6xl text-mustard sm:text-8xl">
+          <h1 className="mt-5 text-5xl leading-[1.05] font-extrabold tracking-tight text-white sm:text-7xl">
             {hero.title[0]}
             <br />
-            <span className="text-cream">{hero.title[1]}</span>
+            <span className="text-[#5fe3f0]">{hero.title[1]}</span>
           </h1>
-          <p className="mt-6 max-w-lg text-lg leading-relaxed text-cream/80">{hero.lead}</p>
+          <p className="mt-6 max-w-md text-lg leading-relaxed text-white/75">{hero.lead}</p>
           <div className="mt-9 flex flex-wrap items-center gap-4">
-            <a href="#projects" className="pill bg-aqua px-7 py-3.5 text-navy shadow-[0_5px_0_#0f4450]">
+            <a href="#projects" className="pill bg-[#1a8cff] px-8 py-3.5 text-white shadow-[0_10px_30px_-8px_#1a8cff]">
               See the work
             </a>
-            <a href="#contact" className="pill bg-navy px-7 py-3.5 text-cream shadow-[0_5px_0_#081a22]">
-              <span className="grid h-6 w-6 place-items-center rounded-full bg-mustard text-xs text-navy">→</span>
+            <a href="#contact" className="pill border-2 border-white/25 px-7 py-3 text-white hover:border-white/60">
               Get in touch
             </a>
           </div>
+          <div className="mt-10 text-sm leading-relaxed text-white/70">
+            <p className="font-bold text-white">Mike Bender</p>
+            <p>25 years building software for manufacturers</p>
+          </div>
         </div>
-        <FlatMonitor />
+        <div className="relative -mx-5 flex h-[26rem] items-end justify-center sm:h-[32rem] lg:mx-0 lg:h-full lg:min-h-[44rem]">
+          <Image
+            src="/people/mike-hero.webp"
+            alt="Mike Bender"
+            width={900}
+            height={969}
+            priority
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="h-full w-auto max-w-none object-contain object-bottom drop-shadow-[0_30px_60px_rgb(4_12_28/0.6)] lg:absolute lg:bottom-0 lg:left-1/2 lg:h-[96%] lg:-translate-x-1/2"
+          />
+        </div>
       </div>
+      <HeroBand />
     </section>
+  );
+}
+
+// The design's lower band: three-plus columns on blue, cut by a dark diagonal.
+function HeroBand() {
+  const icons = [
+    <path key="a" d="M4 20h16M6 16V8M11 16V4M16 16v-6" />,
+    <path key="b" d="M12 3a9 9 0 1 0 9 9M12 7v5l3 2M17 3h4v4" />,
+    <path key="c" d="M4 12l5 5L20 6" />,
+    <path key="d" d="M12 3v18M17 7.5C17 5.6 14.8 4.5 12 4.5S7 5.6 7 7.5s2 2.8 5 3.4 5 1.6 5 3.6-2.2 3-5 3-5-1.1-5-3" />,
+  ];
+  return (
+    <div className="relative bg-[linear-gradient(110deg,#0e3f6e,#1572a8_55%,#1386b8)]">
+      <div className="pointer-events-none absolute inset-0 hidden bg-[#0d1830] lg:block [clip-path:polygon(62%_100%,100%_18%,100%_100%)]" />
+      <div className={`${wrap} relative grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4`}>
+        {stats.map((s, i) => (
+          <div key={s.label} className="text-center">
+            <svg viewBox="0 0 24 24" className="mx-auto h-11 w-11 text-white" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              {icons[i]}
+            </svg>
+            <p className="mt-4 text-3xl font-extrabold tracking-tight text-white">{s.value}</p>
+            <p className="mx-auto mt-2 max-w-[15rem] text-sm leading-relaxed text-white/70">{s.label}</p>
+          </div>
+        ))}
+      </div>
+    </div>
   );
 }
 
 function Work() {
   const icon = ["bg-aqua text-navy", "bg-coral text-cream", "bg-teal text-mustard", "bg-navy text-aqua"];
   return (
-    <section id="work" className="bg-mustard pb-20 sm:pb-28">
-      <div className={`${wrap} pt-8`}>
+    <section id="work" className="bg-mustard py-20 sm:py-28">
+      <div className={wrap}>
         <SectionHead kicker="What I do" title="Four layers, one picture." aside="Every system in the plant, reading from the same live picture of the factory." />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {capabilities.map((c, i) => (
@@ -150,24 +181,6 @@ function Work() {
             </div>
           ))}
         </div>
-      </div>
-    </section>
-  );
-}
-
-function Stats() {
-  return (
-    <section className="bg-navy py-14">
-      <div className={`${wrap} grid gap-10 sm:grid-cols-2 lg:grid-cols-4`}>
-        {stats.map((s, i) => (
-          <div key={s.label}>
-            <p className={`display text-5xl ${["text-mustard", "text-aqua", "text-coral", "text-sand"][i]}`}>{s.value}</p>
-            <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-cream/10">
-              <div className={`h-full rounded-full ${["bg-mustard", "bg-aqua", "bg-coral", "bg-sand"][i]}`} style={{ width: `${(s.ring ?? 1) * 100}%` }} />
-            </div>
-            <p className="mt-3 text-sm leading-snug text-cream/70">{s.label}</p>
-          </div>
-        ))}
       </div>
     </section>
   );
@@ -387,9 +400,7 @@ export default function Home() {
         <Nav />
         <main>
           <Hero />
-          <Wave top="text-teal" bottom="bg-mustard" />
           <Work />
-          <Stats />
           <Examples />
           <Projects />
           <Experience />
