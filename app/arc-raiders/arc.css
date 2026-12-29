@@ -1,0 +1,38 @@
+.arc-tabs { display: flex; flex-wrap: wrap; gap: 0 0.25rem; }
+.arc-tabs a { padding: 0.6rem 0.55rem; font-size: 0.85rem; font-weight: 600; color: rgb(255 255 255 / 0.65); border-bottom: 2px solid transparent; white-space: nowrap; }
+.arc-tabs a:hover { color: #fff; }
+.arc-tabs a[aria-current="page"] { color: #fff; border-color: var(--color-cyan); }
+.arc-tabs a:focus-visible, .arc-doc a:focus-visible, .arc-doc .scroll:focus-visible, .arc-toc summary:focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; }
+
+.arc-toc { margin: 0 0 1.5rem; border: 1px solid rgb(255 255 255 / 0.14); padding: 0.7rem 1rem; }
+.arc-toc summary { cursor: pointer; font-weight: 600; color: #fff; }
+.arc-toc ul { margin-top: 0.5rem; columns: 16rem; }
+.arc-toc a { display: block; padding: 0.35rem 0; color: var(--color-cyan); }
+
+.arc-doc { line-height: 1.65; overflow-wrap: break-word; }
+.arc-doc h1 { font-family: var(--font-head); font-weight: 800; font-size: clamp(1.7rem, 5vw, 2.5rem); line-height: 1.15; color: #fff; margin-bottom: 1.25rem; }
+.arc-doc h2 { font-family: var(--font-head); font-weight: 700; font-size: 1.3rem; line-height: 1.3; color: #fff; margin: 2.75rem 0 0.9rem; padding-top: 1.1rem; border-top: 1px solid rgb(255 255 255 / 0.14); }
+.arc-doc h1, .arc-doc h2, .arc-doc h3 { scroll-margin-top: 9rem; }
+.arc-doc h3 { font-weight: 700; color: #fff; margin: 1.75rem 0 0.6rem; }
+.arc-doc p { margin: 0.8rem 0; max-width: 46rem; }
+.arc-doc strong { color: #fff; }
+.arc-doc a { color: var(--color-cyan); text-decoration: underline; text-underline-offset: 3px; }
+.arc-doc ul, .arc-doc ol { margin: 0.8rem 0; padding-left: 1.4rem; max-width: 46rem; }
+.arc-doc ul { list-style: disc; }
+.arc-doc ol { list-style: decimal; }
+.arc-doc li { margin: 0.4rem 0; }
+.arc-doc li:has(> input) { list-style: none; margin-left: -1.4rem; }
+.arc-doc li > input { margin-right: 0.5rem; accent-color: var(--color-cyan); }
+.arc-doc code { background: rgb(255 255 255 / 0.1); padding: 0.1em 0.35em; font-size: 0.9em; }
+.arc-doc pre { overflow-x: auto; background: var(--color-char); padding: 1rem; margin: 1rem 0; font-size: 0.8rem; line-height: 1.45; }
+.arc-doc pre code { background: none; padding: 0; font-size: inherit; }
+.arc-doc .scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid rgb(255 255 255 / 0.14); }
+.arc-doc table { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.arc-doc th { text-align: left; color: #fff; background: var(--color-char); white-space: nowrap; }
+.arc-doc th:empty { padding: 0; }
+.arc-doc th, .arc-doc td { padding: 0.55rem 0.75rem; vertical-align: top; min-width: 3rem; }
+.arc-doc tr + tr td, .arc-doc tbody tr td { border-top: 1px solid rgb(255 255 255 / 0.09); }
+.arc-doc td { overflow-wrap: normal; }
+@media (max-width: 640px) { .arc-doc td { min-width: 4.5rem; max-width: 17rem; } .arc-doc td:has(.tick) { min-width: 0; } }
+.arc-doc .tick { display: inline-flex; align-items: center; justify-content: center; width: 1.1rem; height: 1.1rem; border: 1.5px solid rgb(255 255 255 / 0.5); font-size: 0.8rem; line-height: 1; }
+.arc-doc .tick.done { background: var(--color-cyan); border-color: var(--color-cyan); color: var(--color-coal); font-weight: 800; }
