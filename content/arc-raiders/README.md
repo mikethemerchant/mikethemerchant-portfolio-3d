@@ -2,7 +2,7 @@
 title: ARC Raiders (domain map)
 updated: 2026-12-28
 ---
-# ARC Raiders: the domain
+# ARC Raiders field guide
 
 | Page | Answers |
 |---|---|
