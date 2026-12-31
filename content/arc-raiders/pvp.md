@@ -1,6 +1,6 @@
 ---
 title: ARC Raiders PvP
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 # PvP
 
@@ -59,6 +59,15 @@ From one November 2025 guide, so treat as a baseline. Change one thing at a time
 | Horizontal / vertical look boost | 140–150 / 120, ramp 0.5s |
 | Zoom look boost H / V | 70–85 / 50–70, ramp 0.2–0.3s |
 | Interact / reload | Prioritize Reload |
+
+## Hearing footsteps
+The game has no separate sliders for your own footsteps, rain or wind (as far as the guides show, 2026-12-31 ⚠️). What works:
+- **Night Mode on** (top of the audio list, under audio output). It squeezes the mix: quiet sounds like footsteps come up, gunfire and wind come down. The cost: distance and direction get harder to judge. If players keep turning out farther away than they sounded, try a raid with it off.
+- **Music and voice chat down or off.** Keep the master volume up.
+- **Headphones, and PS5 3D Audio on** (Settings → Sound → Audio Output). TV speakers lose direction.
+- **Your own noise is the loudest.** Walk, don't sprint, near buildings; stop for a second before a door or stairs.
+
+No guide gives PS5 slider numbers. When the in-game menu is checked, write its sliders here.
 
 Console-only crossplay was a one-week test, off again since 2.11.0. Expect PC players.
 

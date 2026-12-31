@@ -15,7 +15,7 @@ updated: 2026-12-31
 | **ARC Alloy** (first 22) | Three benches (18) and quests (4) |
 | Mechanical, Electrical, Advanced Mechanical, Advanced Electrical Components | Workshop, guns |
 | Wires (17), Battery (4), Sensors (3), Durable Cloth (6), Antiseptic (10) | Quests and Medical Lab |
-| Blueprints | **Learn on sight.** Duplicates sell for 5,000 |
+| Blueprints | **Keep every new one.** Learn it only in Speranza after extracting: inventory → "Learn and Consume" (no learning mid-raid; lost if you die carrying it). Once learned it stays. Duplicates sell for 5,000 |
 
 ## Values
 | Item | Sells | Recycles into |

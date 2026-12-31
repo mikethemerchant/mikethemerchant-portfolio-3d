@@ -1,6 +1,6 @@
 ---
 title: ARC Raiders (domain map)
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 # ARC Raiders field guide
 
@@ -35,6 +35,7 @@ Speranza ──▶ pick kit ──▶ drop ──▶ loot + fight ──▶ extr
 - **Ceasefire** (since 2.9.0, 2026-12-08): a PvE map condition, always live on at least one map, rotating. Players can't hurt each other; ARC is tougher; the rarest loot drops a tier (1 epic weapon becomes 2 rares). **Same stash, XP and quests.** The map screen shows conditions for the next hour.
 - **Expeditions** (the optional wipe) are **paused until early 2027**. Nothing to decide until then.
 - **Workshop, quests and stash size** are the real progression. Levels give skill points: 76 in all.
+- **XP per raid** (guides via search, 2026-12-31 ⚠️ numbers vary): search every container (~200, big caches and ARC parts ~500), damage ARC (not only kills), assists ~250, time alive ~3 a second, extracting ~1,000–2,000. Searching counts even if you leave the loot. Dying loses the extract bonus.
 
 ## Plan (first 20 raids)
 Status: **not started. Game not loaded yet (2026-12-28).**

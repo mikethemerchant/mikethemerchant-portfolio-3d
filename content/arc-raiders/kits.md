@@ -1,6 +1,6 @@
 ---
 title: ARC Raiders kits and the bank
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 # Kits and the bank
 
@@ -16,6 +16,8 @@ Costs are rough guide figures from before Frozen Trail. Guns per [weapons](weapo
 | **T2 Mid** (~25K) | Fights you choose | Combat Mk. 2, medium | **Rattler IV + Anvil**, or Il Toro + Renegade | **3** |
 | **T3 Premium** (~50K) | Meant to fight | Combat Mk. 3 Aggressive, medium or heavy | **Tempest + Vulcano**, or Bettina + Bobcat | **2** |
 | **ARC hunter** | Big machines, on Ceasefire | Combat Mk. 2+, medium or heavy | **Hullcracker + Bettina** (or Ferro) | **2** |
+
+**Free-kit loop (tested 2026-12-31):** load in, mark the nearest exit as a waypoint, loot whatever is on the way, extract. Swap the free augment for a Looting one with a Safe Pocket and repeat. Next step: pick one building of the loot type you need on the way to that exit.
 
 T1 carries: 5 bandages, 3 shield chargers, 2 light grenades, 60+ rounds for the main gun, 15 heavy for the Ferro. Duo nights: add a Defibrillator each. (Amounts are a starting point, not tested.)
 

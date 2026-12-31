@@ -35,7 +35,7 @@ Pressure, base, never gassed, gets a partner up. **Mobility 32 / Conditioning 31
 | Vigorous Vaulter | 1 | Vaulting not slowed when exhausted |
 | Stubborn Mule | 5 | Stamina regen suffers less when overloaded |
 | Vault 'N' Carry | 1 | Vault while holding a carryable |
-| *10:* Mule's Gallop **or** Back On Your Feet | 1 | Sprint while overloaded **or** regen health when critically hurt |
+| *10:* Mule's Gallop **or** Back On Your Feet | 1 | Sprint while overloaded **or** regen health when critically hurt (before you go down; it is not a self-revive. Nothing in the game self-revives: only a teammate or a Defibrillator gets you up) |
 | Downed But Determined | 5 | ~6s more per level before collapse when downed (base 100s) |
 | Crawl Before You Walk | 5 | Crawl faster when downed |
 | Broad Shoulders | 5 | +2 carry weight per level |
