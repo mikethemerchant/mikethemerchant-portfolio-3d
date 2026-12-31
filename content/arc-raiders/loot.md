@@ -1,6 +1,6 @@
 ---
 title: ARC Raiders loot (keep, recycle, sell)
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 # Loot
 
@@ -49,6 +49,11 @@ updated: 2026-12-28
 - **Backpack full, drop in order:** common salvage → spare ammo → low trinkets. Compare value per slot.
 - **Safe Pocket:** the blueprint or key, always.
 - **Coins go to** stash space first ([tracker](tracker.md)): level 5 (160 slots) costs 55,000 in total.
+
+## Wires and Battery: where
+- **Electrical and technological containers** on any map.
+- **Dam:** Research & Administration upper floor (main door, yellow zipline behind a desk); Power Generation Complex; the substations. High heat at R&A.
+- **Shortcut:** recycle Sensors or Processors for Wires (see Values). Celeste sells Wires, and bought ones count for the quest.
 
 ## Blueprints: where
 - **Raider containers, any map:** Anvil, Bettina, Il Toro, Osprey, Torrente, Venator.
