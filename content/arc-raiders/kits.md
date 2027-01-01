@@ -1,6 +1,6 @@
 ---
 title: ARC Raiders kits and the bank
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 # Kits and the bank
 
@@ -18,6 +18,26 @@ Costs are rough guide figures from before Frozen Trail. Guns per [weapons](weapo
 | **ARC hunter** | Big machines, on Ceasefire | Combat Mk. 2+, medium or heavy | **Hullcracker + Bettina** (or Ferro) | **2** |
 
 **Free-kit loop (tested 2026-12-31):** load in, mark the nearest exit as a waypoint, loot whatever is on the way, extract. Swap the free augment for a Looting one with a Safe Pocket and repeat. Next step: pick one building of the loot type you need on the way to that exit.
+
+### T1 bill of materials (the set you actually run, 2027-01-01)
+Looting Mk. 1, light shield, Rattler II, Ferro II, 80 medium, 20 heavy, 4 bandages, 2 shield rechargers, 3 Li'l Smokes, 1 Adrenaline. Workshop recipes from arcraiders.wiki and guides; ⚠️ = sources disagree, the bench wins.
+
+| Item | Qty | Metal | Rubber | Plastic | Chem | Fabric | Other |
+|---|---|---|---|---|---|---|---|
+| Looting Mk. 1 | 1 | | 6 | 6 | | | |
+| Light Shield ⚠️ | 1 | | | 4 | | | 2 ARC Alloy |
+| Rattler I + II | 1 | 26 | 22 | | | | |
+| Ferro I + II | 1 | 12 | 2 | | | | |
+| Medium ammo ⚠️ (3 Metal + 2 Chem = 10) | 80 | 24 | | | 16 | | |
+| Heavy ammo ⚠️ (same, 10) | 20 | 6 | | | 4 | | |
+| Bandage | 4 | | | | | 20 | |
+| Shield Recharger ⚠️ | 2 | | 10 | | | | 2 ARC Powercell |
+| Li'l Smoke | 3 | | | 3 | 15 | | |
+| Adrenaline Shot ⚠️ | 1 | | | 3 | 3 | | |
+| **Whole set** | | **68** | **40** | **16** | **38** | **20** | 2 Alloy, 2 Powercell |
+| **Refill only** (you extracted) | | 30 | 10 | 6 | 38 | 20 | 2 Powercell |
+
+At sell prices the whole set is ~11,400 coins of material; crafting costs no coins. **Five sets (T1 par):** 340 Metal, 200 Rubber, 80 Plastic, 190 Chemicals, 100 Fabric, 10 Alloy, 10 Powercells. **Chemicals and Metal run out first.**
 
 T1 carries: 5 bandages, 3 shield chargers, 2 light grenades, 60+ rounds for the main gun, 15 heavy for the Ferro. Duo nights: add a Defibrillator each. (Amounts are a starting point, not tested.)
 

@@ -11,9 +11,9 @@ Objectives from guides, which disagree in places ⚠️. The in-game tracker win
 
 | Quest | From | Map | What to do | Pays |
 |---|---|---|---|---|
-| **Down To Earth** | Shani | Any (Dam best) | **In one round:** find a Field Crate (big silver box), carry it to a Field Depot's supply station (no weapons while carrying). Dam: Water Towers, Water Treatment, Electrical | **Combat Mk. 1, Medium Shield** |
-| **A Better Use** | Tian Wen | Any ⚠️ | Find a Call Station (shows on the map only up close), call a Supply Drop, loot it | Mods, XP ⚠️ |
-| **Safe Passage** | Apollo | Any | Destroy 2 ARC with explosive grenades ⚠️ | ? |
+| **What Goes Around** | Apollo | Any | Destroy 1 ARC with a Fireball Burner (the Burner is the weapon: it uses up one) | 3 Blaze Grenade, 2 Noisemaker, a cosmetic ⚠️ |
+| **Collision Course** | Tian Wen | Any with Comets | Kill a Comet **before it self-destructs** (or no drop), bring back the Comet Igniter | Canto I, Extended Medium Mag III, Muzzle Brake II, 5,000 XP |
+| **Greasing Her Palms** | Celeste | Dam, Buried, Spaceport | Dam: locked room in **Water Treatment Control** (Dam Surveillance Key, given on accept; carry it in the Safe Pocket). Spaceport: stand by the rocket thrusters outside Rocket Assembly. Buried: 6th-floor barricade in Space Travel (JKV logo) | **Lure Grenade blueprint**, Speaker Component, Electrical Components |
 | To The Skies | Apollo | Dam, Spaceport, Blue Gate, Riven | Scan a crashed Probe and a Courier; fit Performance Steel, Pop Trigger, Synthetic Resin, Thermo Lining into a Gondola Prototype; back away | ~8,000 XP |
 | In My Image | ? | ? | Find androids ⚠️ | ? |
 | Boarding The Frigate | Celeste | Frigate condition (rotates, Dam included) | Ride a Reclaimer disc up, 100 damage each to a Hydra, Vaporizer and Rocketeer | 10,000 XP |
@@ -22,6 +22,8 @@ Objectives from guides, which disagree in places ⚠️. The in-game tracker win
 | Shoring Up Defenses | Apollo | Riven Tides | Kill 5 Wasps, 3 Fireflies; maybe crane structure and Hotel windows ⚠️ | ? |
 | Sizing Things Up | Celeste | Pendola | Photograph and analyze the Emperor's leg; dig up the Harvester payload, **extract with the ARC Conductive Coupler** (Safe Pocket) | Bettina I, 60 heavy ammo, 5,000 XP |
 | Exploring Pendola Pass | Celeste | Pendola | ? | ? |
+
+Done: Safe Passage, A Better Use (2027-01-01).
 
 ## First 25
 | | Quest | From | Map | Hand in | Pays |
@@ -33,8 +35,8 @@ Objectives from guides, which disagree in places ⚠️. The in-game tracker win
 | [x] 2026-12-31 | A Bad Feeling | Celeste | Any | | 5 Duct Tape, 5 Steel Spring, 10 Metal |
 | [ ] | Hatch Repairs | Shani | Any | | **Raider Hatch Key**, Binoculars |
 | [ ] | The Right Tool | Tian Wen | Any | | Stitcher II, Extended Light Mag I |
-| [ ] | Down To Earth | Shani | Any | | **Combat Mk. 1, Medium Shield** |
-| [ ] | A Better Use | Tian Wen | Several | | Muzzle Brake II, Stable Stock I |
+| [x] 2027-01-01 | Down To Earth | Shani | Any | | **Combat Mk. 1, Medium Shield** |
+| [x] 2027-01-01 | A Better Use | Tian Wen | Several | | Muzzle Brake II, Stable Stock I |
 | [ ] | The Trifecta | Shani | Any | 2 each Hornet Driver, Snitch Scanner, Wasp Driver | **Combat Mk. 2, Dam Control Tower Key, Hatch Key** |
 | [ ] | Greasing Her Palms | Celeste | Dam, Buried, Spaceport | | Lure Grenade blueprint |
 | [ ] | Dormant Barons | Shani | Dam, Spaceport, Blue Gate | | Door Blockers, smokes |

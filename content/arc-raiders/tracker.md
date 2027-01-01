@@ -7,7 +7,7 @@ updated: 2027-01-01
 ## Now
 | Rounds played | Level | Coins | Skill points spent | Extracted, last 5 | Next goal |
 |---|---|---|---|---|---|
-| ? | 10 | ? | ? / 76 | ? | Down To Earth on Dam (Combat Mk. 1, Medium Shield) |
+| ? | 10 | ? | ? / 76 | ? | The Trifecta: 2 each Hornet Driver, Snitch Scanner, Wasp Driver |
 
 ## Maps (by rounds played)
 - [x] Dam Battlegrounds (start)
@@ -30,12 +30,12 @@ Do first: **Gunsmith 1, Gear Bench 1, Medical Lab 1**, then Refiner 1 and Utilit
 | [x] 2026-12-30 | Refiner 1 | 60/60 Metal, 5/5 ARC Powercell |
 | [x] 2026-12-31 | Utility Station 1 | 50/50 Plastic, 6/6 ARC Alloy |
 | [x] 2026-12-31 | Explosives Station 1 | 50/50 Chemicals, 6/6 ARC Alloy |
-| [ ] | Gunsmith 2 | 0/3 Rusted Tools, 0/5 Mechanical Components, 0/8 Wasp Driver |
-| [ ] | Gear Bench 2 | 0/3 Power Cable, 0/5 Electrical Components, 0/5 Hornet Driver |
-| [ ] | Medical Lab 2 | 1/2 Cracked Bioscanner, 0/5 Durable Cloth, 0/8 Tick Pod |
-| [ ] | Refiner 2 | 0/3 Toaster, 0/5 ARC Motion Core, 0/8 Fireball Burner |
-| [ ] | Utility Station 2 | 0/2 Damaged Heat Sink, 0/5 Electrical Components, 0/6 Snitch Scanner |
-| [ ] | Explosives Station 2 | 0/3 Synthesized Fuel, 0/5 Crude Explosives, 0/5 Pop Trigger |
+| [x] 2027-01-01 | Gunsmith 2 | 3/3 Rusted Tools, 5/5 Mechanical Components, 8/8 Wasp Driver |
+| [x] 2027-01-01 | Gear Bench 2 | 3/3 Power Cable, 5/5 Electrical Components, 5/5 Hornet Driver |
+| [x] 2027-01-01 | Medical Lab 2 | 2/2 Cracked Bioscanner, 5/5 Durable Cloth, 8/8 Tick Pod |
+| [ ] | Refiner 2 | 0/3 Toaster (floor pickups in Dam homes), 5/5 ARC Motion Core (12 held), 0/8 Fireball Burner |
+| [ ] | Utility Station 2 | 2/2 Damaged Heat Sink, 5/5 Electrical Components, 0/6 Snitch Scanner |
+| [x] 2027-01-01 | Explosives Station 2 | 3/3 Synthesized Fuel, 5/5 Crude Explosives, 5/5 Pop Trigger |
 | [ ] | Gunsmith 3 | 0/3 Rusted Gear, 0/5 Advanced Mechanical, 0/4 Sentinel Firing Core |
 | [ ] | Gear Bench 3 | 0/3 Industrial Battery, 0/5 Advanced Electrical, 0/6 Bastion Cell |
 | [ ] | Medical Lab 3 | 0/3 Rusted Shut Medical Kit, 0/8 Antiseptic, 0/5 Surveyor Vault |
@@ -46,7 +46,7 @@ Do first: **Gunsmith 1, Gear Bench 1, Medical Lab 1**, then Refiner 1 and Utilit
 Later: Gunsmith 4 and the Research Station need the Outpost (Pendola-era materials). Added when the Outpost opens.
 
 ## Scrappy (the rooster: free materials every raid)
-- [ ] **Level 2:** 0/1 Dog Collar (homes: Pale Apartments and Ruby Residence on Dam; Buried City apartments)
+- [x] 2027-01-01 **Level 2:** 1/1 Dog Collar (homes: Pale Apartments and Ruby Residence on Dam; Buried City apartments)
 - [ ] **Level 3:** 0/3 Lemon, 0/3 Apricot (Dam's Red Lakes; Blue Gate's Olive Grove)
 - [ ] **Level 4:** 0/6 Prickly Pear, 0/6 Olives, 0/1 Cat Bed
 - [ ] **Level 5:** 0/12 Apricot, 0/12 Mushroom, 0/3 Very Comfortable Pillow
@@ -58,10 +58,10 @@ Later: Gunsmith 4 and the Research Station need the Outpost (Pendola-era materia
 | [x] 2026-12-30 | 2 | 88 | 5,000 |
 | [x] 2026-12-30 | 3 | 112 (game showed 111 ⚠️) | 10,000 |
 | [x] 2026-12-31 | 4 | 136 | 15,000 |
-| [ ] | 5 | 160 | 25,000 |
-| [ ] | 6 | 184 | 40,000 |
-| [ ] | 7 | 208 | 60,000 |
-| [ ] | 8 | 232 | 90,000 |
+| [x] by 2027-01-01 | 5 | 160 | 25,000 |
+| [x] by 2027-01-01 | 6 | 184 | 40,000 |
+| [x] by 2027-01-01 | 7 | 208 | 60,000 |
+| [ ] | 8 | 232 | 100,000 (game; wiki said 90,000) |
 | [ ] | 9 | 256 | 130,000 |
 
 Levels 10–12 cost 300,000, 750,000 and 1,500,000 (328 slots).
