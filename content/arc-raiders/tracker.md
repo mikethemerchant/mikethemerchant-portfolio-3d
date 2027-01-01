@@ -1,13 +1,13 @@
 ---
 title: ARC Raiders tracker
-updated: 2026-12-28
+updated: 2027-01-01
 ---
 # Tracker
 
 ## Now
 | Rounds played | Level | Coins | Skill points spent | Extracted, last 5 | Next goal |
 |---|---|---|---|---|---|
-| 1 | 1 | ? | 0 / 76 | 0/1 | Extract once from Dam: Red Lakes Balcony Lift |
+| ? | 10 | ? | ? / 76 | ? | Down To Earth on Dam (Combat Mk. 1, Medium Shield) |
 
 ## Maps (by rounds played)
 - [x] Dam Battlegrounds (start)
@@ -32,7 +32,7 @@ Do first: **Gunsmith 1, Gear Bench 1, Medical Lab 1**, then Refiner 1 and Utilit
 | [x] 2026-12-31 | Explosives Station 1 | 50/50 Chemicals, 6/6 ARC Alloy |
 | [ ] | Gunsmith 2 | 0/3 Rusted Tools, 0/5 Mechanical Components, 0/8 Wasp Driver |
 | [ ] | Gear Bench 2 | 0/3 Power Cable, 0/5 Electrical Components, 0/5 Hornet Driver |
-| [ ] | Medical Lab 2 | 0/2 Cracked Bioscanner, 0/5 Durable Cloth, 0/8 Tick Pod |
+| [ ] | Medical Lab 2 | 1/2 Cracked Bioscanner, 0/5 Durable Cloth, 0/8 Tick Pod |
 | [ ] | Refiner 2 | 0/3 Toaster, 0/5 ARC Motion Core, 0/8 Fireball Burner |
 | [ ] | Utility Station 2 | 0/2 Damaged Heat Sink, 0/5 Electrical Components, 0/6 Snitch Scanner |
 | [ ] | Explosives Station 2 | 0/3 Synthesized Fuel, 0/5 Crude Explosives, 0/5 Pop Trigger |

@@ -1,19 +1,36 @@
 ---
 title: ARC Raiders quests
-updated: 2026-12-28
+updated: 2027-01-01
 ---
 # Quests
 
 Page order from the wiki, not a confirmed unlock order. The page lists no objectives; the in-game tracker has those. **Bold** = a reward worth chasing. Tick when done.
+
+## Active now (2027-01-01)
+Objectives from guides, which disagree in places ⚠️. The in-game tracker wins.
+
+| Quest | From | Map | What to do | Pays |
+|---|---|---|---|---|
+| **Down To Earth** | Shani | Any (Dam best) | **In one round:** find a Field Crate (big silver box), carry it to a Field Depot's supply station (no weapons while carrying). Dam: Water Towers, Water Treatment, Electrical | **Combat Mk. 1, Medium Shield** |
+| **A Better Use** | Tian Wen | Any ⚠️ | Find a Call Station (shows on the map only up close), call a Supply Drop, loot it | Mods, XP ⚠️ |
+| **Safe Passage** | Apollo | Any | Destroy 2 ARC with explosive grenades ⚠️ | ? |
+| To The Skies | Apollo | Dam, Spaceport, Blue Gate, Riven | Scan a crashed Probe and a Courier; fit Performance Steel, Pop Trigger, Synthetic Resin, Thermo Lining into a Gondola Prototype; back away | ~8,000 XP |
+| In My Image | ? | ? | Find androids ⚠️ | ? |
+| Boarding The Frigate | Celeste | Frigate condition (rotates, Dam included) | Ride a Reclaimer disc up, 100 damage each to a Hydra, Vaporizer and Rocketeer | 10,000 XP |
+| A First Foothold | Apollo | Blue Gate | 4 stops round the map: observation deck (Ridgeline), comms terminal (Olive Grove), roof plates, one more ⚠️. Across raids is fine | 3 each Shrapnel, Snap Blast, Heavy Fuze grenades |
+| Battening Down | Apollo | Riven Tides | Photograph sea-wall cracks, sample seaweed, fix the leaking oil pipe | Smoke Grenade Trap, Hotel Keycard ⚠️ |
+| Shoring Up Defenses | Apollo | Riven Tides | Kill 5 Wasps, 3 Fireflies; maybe crane structure and Hotel windows ⚠️ | ? |
+| Sizing Things Up | Celeste | Pendola | Photograph and analyze the Emperor's leg; dig up the Harvester payload, **extract with the ARC Conductive Coupler** (Safe Pocket) | Bettina I, 60 heavy ammo, 5,000 XP |
+| Exploring Pendola Pass | Celeste | Pendola | ? | ? |
 
 ## First 25
 | | Quest | From | Map | Hand in | Pays |
 |---|---|---|---|---|---|
 | [ ] | Picking Up The Pieces | Shani | Any | | **Rattler III**, 80 medium ammo |
 | [ ] | Clearer Skies | Shani | Any | 3 ARC Alloy | Light Shield, 3 Sterilized Bandage |
-| [ ] | Trash Into Treasure | Shani | Any | 1 Battery, 6 Wires | **Tactical Mk. 1**, 3 Adrenaline Shot |
+| [x] 2026-12-31 | Trash Into Treasure | Shani | Any | 1 Battery, 6 Wires | **Tactical Mk. 1**, 3 Adrenaline Shot |
 | [ ] | Off The Radar | Shani | Any | | 2 Defibrillator |
-| [ ] | A Bad Feeling | Celeste | Any | | 5 Duct Tape, 5 Steel Spring, 10 Metal |
+| [x] 2026-12-31 | A Bad Feeling | Celeste | Any | | 5 Duct Tape, 5 Steel Spring, 10 Metal |
 | [ ] | Hatch Repairs | Shani | Any | | **Raider Hatch Key**, Binoculars |
 | [ ] | The Right Tool | Tian Wen | Any | | Stitcher II, Extended Light Mag I |
 | [ ] | Down To Earth | Shani | Any | | **Combat Mk. 1, Medium Shield** |
