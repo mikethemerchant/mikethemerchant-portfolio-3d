@@ -1,21 +1,53 @@
 ---
 title: ARC Raiders loot (keep, recycle, sell)
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 # Loot
 
 **The rule:** the item card says what still needs it. Then this page. Expeditions are paused until early 2027, so don't hoard for them.
 
-## Never sell (early game)
-| Item | For |
+## Keep list (2027-01-01)
+Everything not on this list: sell it. Recycle only to fill a basic material you're short of. **Basic materials (Metal, Rubber, Plastic, Chemicals, Fabric): keep all.** Counts are the total still needed; when a row is done, it leaves the list.
+
+**1. Benches and quests (exact)**
+| Keep | Need | For |
+|---|---|---|
+| Toaster | 3 | Refiner 2 |
+| Fireball Burner | 9 | Refiner 2 (8), What Goes Around (1) |
+| ARC Motion Core | 5 + spares | Refiner 2; Magnetic Accelerators (2 each) |
+| Snitch Scanner | 8 | Utility 2 (6), The Trifecta (2) |
+| Hornet Driver | 2 | The Trifecta |
+| Wasp Driver | 2 | The Trifecta. **Sell the rest** |
+| Comet Igniter | 1 | Collision Course |
+| Performance Steel, Pop Trigger, Synthetic Resin, Thermo Lining | 1 each | To The Skies |
+| Advanced Electrical | 10 | Gear Bench 3 (5), Utility 3 (5) |
+| ARC Circuitry | 10 | Refiner 3 (or craft: 8 ARC Alloy at Refiner 2) |
+| Advanced Mechanical | 5 | Gunsmith 3 |
+| Antiseptic | 8 | Medical Lab 3 |
+| Explosive Compound | 5 | Explosives 3 |
+| Rusted Gear, Industrial Battery, Rusted Shut Medical Kit, Motor, Fried Motherboard, Laboratory Reagents | 3 each | Level-3 benches |
+| Sentinel Firing Core 4 · Bastion Cell 6 · Surveyor Vault 5 · Bombardier Cell 6 · Leaper Pulse Unit 4 · Rocketeer Driver 3 | | Level-3 benches (ARC drops) |
+| Lemon 3 · Apricot 15 · Prickly Pear 6 · Olives 6 · Mushroom 12 · Cat Bed 1 · Very Comfortable Pillow 3 | | Scrappy 3–5 |
+| Blueprints | all new ones | Learn in Speranza ("Learn and Consume"); duplicates sell for 5,000 |
+
+**2. The bank at par (T1 ×5, T2 ×3, T3 ×2; see [kits](kits.md))**
+Loot-only parts to stockpile, beyond the list above:
+
+| Keep | Par total |
 |---|---|
-| **Dog Collar**, Lemon, Apricot, Olives, Prickly Pear, Cat Bed, Mushroom, Very Comfortable Pillow | Scrappy, who brings materials every raid |
-| **Rusted Tools, Rusted Gear, Power Cable, Industrial Battery, Cracked Bioscanner, Rusted Shut Medical Kit, Damaged Heat Sink, Fried Motherboard, Toaster, Motor, Synthesized Fuel, Laboratory Reagents** | Workshop levels 2–3 |
-| **ARC parts** (Wasp and Hornet Drivers, Tick Pods, Snitch Scanners, Pop Triggers, Fireball Burners…) | Workshop and quests ([arc](arc.md)) |
-| **ARC Alloy** (first 22) | Three benches (18) and quests (4) |
-| Mechanical, Electrical, Advanced Mechanical, Advanced Electrical Components | Workshop, guns |
-| Wires (17), Battery (4), Sensors (3), Durable Cloth (6), Antiseptic (10) | Quests and Medical Lab |
-| Blueprints | **Keep every new one.** Learn it only in Speranza after extracting: inventory → "Learn and Consume" (no learning mid-raid; lost if you die carrying it). Once learned it stays. Duplicates sell for 5,000 |
+| ARC Powercell | 27 (every shield charger) |
+| Battery | 20 (Medium Shields) |
+| Steel Spring | 24 (Shrapnel, Advanced Mechanical) |
+| Crude Explosives | 12 (or craft: 6 Chemicals) |
+| Mechanical Components | 18 (or craft: 7 Metal, 3 Rubber) |
+| Electrical Components | 6 (or craft: 8 Plastic, 4 Rubber) |
+| Heavy Gun Parts | 15 |
+| Medium Gun Parts 6 · Simple Gun Parts 6 · Magnets 9 · Hand Drills 9 | |
+| Processors 6 · Durable Cloth 12 · Magnetic Accelerators 4 · Exodus Modules 6 | T3 |
+| ARC Alloy | 10 for T1 shields, plus 8 per ARC Circuitry you craft |
+| Assorted Seeds | all: Celeste trades them (Batteries 5, Steel Springs 6, basics 1) |
+
+**Sell now:** Tick Pods, Cracked Bioscanners, Power Cables, Dog Collars and other finished-bench items; Wasp Drivers past 2; trinkets; duplicate guns.
 
 ## Values
 | Item | Sells | Recycles into |

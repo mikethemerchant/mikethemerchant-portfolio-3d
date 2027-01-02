@@ -75,7 +75,9 @@ Levels 10–12 cost 300,000, 750,000 and 1,500,000 (328 slots).
 | ARC hunter | 0 | 2 | |
 
 ## Blueprints learned
-None yet. Want first: Vita Shot, Anvil, Il Toro, Extended Medium Mag II, Looting Mk. 3 Safekeeper, Tactical Mk. 3 Revival.
+- [x] 2027-01-01 Combat Mk. 3 Aggressive (a gift; crafts at Gear Bench 3)
+
+Want first: Anvil, Tempest, Vulcano, Vita Shot, Il Toro, Extended Medium Mag II, Looting Mk. 3 Safekeeper, Tactical Mk. 3 Revival.
 
 ## Keys held
 None yet. Doors: [maps](maps.md).
